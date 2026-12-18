@@ -41,7 +41,15 @@ I want to build real products where AI is part of daily engineering, and to keep
 
 ## Featured projects
 
-<img src="featured-projects.svg" width="100%" alt="Featured projects, with the languages in each: Not-Rocket-League, Lease Loop, AAIF and the IRC server">
+<sub>Click a card to open its repo</sub>
+
+<p align="center">
+<a href="https://github.com/OneEyedWilly293/danielkwon.dev"><img src="featured/danielkwon.dev.svg" width="98.5%" alt="danielkwon.dev: my portfolio as a 3D room you can explore"></a>
+<a href="https://github.com/OneEyedWilly293/Not-Rocket-League"><img src="featured/Not-Rocket-League.svg" width="49%" alt="Not-Rocket-League: a real-time 3D multiplayer game in the browser"></a>
+<a href="https://github.com/OneEyedWilly293/northfina-lease-loop"><img src="featured/northfina-lease-loop.svg" width="49%" alt="Lease Loop: a circular-economy leasing app, hackathon winner"></a>
+<a href="https://github.com/OneEyedWilly293/AAIF"><img src="featured/AAIF.svg" width="49%" alt="AAIF: reads, sums up and routes support emails"></a>
+<a href="https://github.com/OneEyedWilly293/Internet-Relay-Chat-IRC-_Server"><img src="featured/Internet-Relay-Chat-IRC-_Server.svg" width="49%" alt="IRC server: real chat clients connect to it, many at once"></a>
+</p>
 
 | Project | What it is | My part |
 |---|---|---|
