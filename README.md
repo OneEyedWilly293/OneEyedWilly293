@@ -45,6 +45,7 @@ I want to build real products where AI is part of daily engineering, and to keep
 
 | Project | What it is | My part |
 |---|---|---|
+| [danielkwon.dev](https://github.com/OneEyedWilly293/danielkwon.dev) | My portfolio as a 3D room you can explore, at [danielkwon.dev](https://danielkwon.dev) | Solo, building with Claude agents and Blender MCP |
 | [Not-Rocket-League](https://github.com/OneEyedWilly293/Not-Rocket-League) | Hive final project: a real-time 3D multiplayer game in the browser | Accounts and sessions, with the tests |
 | [Lease Loop](https://github.com/OneEyedWilly293/northfina-lease-loop) | A leasing app for the circular economy. **Won** the Northfina × Hive hackathon | Product pages, lease sliders, eligibility check |
 | [AAIF](https://github.com/OneEyedWilly293/AAIF) | Reads support emails in English and Finnish, sums them up and routes them | Team lead, and the demo on stage |
